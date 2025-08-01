@@ -1,0 +1,17 @@
+{
+  "name": "girlfriends-day-letter",
+  "version": "1.0.0",
+  "description": "A web project to celebrate Girlfriend's Day with a heartfelt letter.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "open src/index.html"
+  },
+  "keywords": [
+    "girlfriend",
+    "letter",
+    "celebration",
+    "girlfriends-day"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
